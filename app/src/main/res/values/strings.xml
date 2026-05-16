@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Find Grandma App</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_record">Record</string>
+    <string name="menu_profile">Profile</string>
+    <string name="menu_weather">Weather</string>
+    <string name="menu_member">Member</string>
+
+
+    <string name="_15">15°</string>
+    <string name="Friday">Friday</string>
+    <string name="mainImageDesc">Main Image</string>
+    <string name="stateImageDesc">State Image Description</string>
+    <string name="main_image_for_temp">Main image for temperature</string>
+    <string name="image_for_hourly_forecast">Image for hourly forecast</string>
+    <string name="cityNameExample">Saint Petersburg</string>
+    <string name="image_for_pgs_indicator">Image for GPS indicator</string>
+    <string name="now">Now</string>
+    <string name="actual_state_of_weather">Actual hourly state of weather</string>
+    <string name="_16_c">16°C</string>
+    <string name="cloudly">Cloudy</string>
+    <string name="feels_like">Feels like:</string>
+    <string name="wind_speed">Wind speed:</string>
+    <string name="gps_loading">Loading GPS</string>
+    <string name="loading_temp">Loading…</string>
+    <string name="update">Update</string>
+    <string name="get_data_error">Failed to retrieve data</string>
+
+
+</resources>

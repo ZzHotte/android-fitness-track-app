@@ -1,0 +1,19 @@
+# Git Ignore for Project Structure, under the root directory of the project
+
+*.iml
+.gradle/*
+/.idea/*
+/build
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+/gradle.properties
+local.properties
+
+# Secrets & signing
+app/google-services.json
+*.jks
+*.keystore
+keystore.properties
+app/release/

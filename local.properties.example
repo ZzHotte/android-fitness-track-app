@@ -1,0 +1,14 @@
+# Copy this file to local.properties and fill in your own values.
+# local.properties is gitignored and never committed.
+
+sdk.dir=C\:\\Users\\YourUser\\AppData\\Local\\Android\\Sdk
+
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
+WEATHERBIT_API_KEY=YOUR_WEATHERBIT_API_KEY
+RAPIDAPI_KEY=YOUR_RAPIDAPI_KEY
+
+# Optional: custom signing keystore (omit to use default debug keystore)
+KEYSTORE_FILE=app.jks
+KEYSTORE_PASSWORD=your_keystore_password
+KEY_ALIAS=your_key_alias
+KEY_PASSWORD=your_key_password

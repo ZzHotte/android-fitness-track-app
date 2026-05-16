@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:paddingBottom="62dp"
+    android:layout_height="match_parent">
+
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:cameraZoom="13"
+        app:uiRotateGestures="true"
+        app:uiZoomControls="true"
+        tools:context=".ui.home.HomeFragment" />
+
+    <!-- Information Panel -->
+    <LinearLayout
+        android:id="@+id/infoPanelll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:background="#AAFFFFFF"
+        android:padding="8dp"
+        android:elevation="8dp">
+
+        <!-- Play / Stop buttons -->
+        <LinearLayout
+
+            android:visibility="gone"
+            android:id="@+id/play_stop_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_gravity="center_horizontal"
+            android:orientation="horizontal">
+
+            <!-- Play Button -->
+            <ImageButton
+                android:id="@+id/btnPlay"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/circular_button_background"
+                android:padding="16dp"
+                android:scaleType="centerInside"
+                app:srcCompat="@drawable/ic_play"
+                android:layout_marginEnd="16dp" />
+
+            <!-- Stop Button -->
+            <ImageButton
+                android:id="@+id/btnStop"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/circular_button_background"
+                android:padding="16dp"
+                android:scaleType="centerInside"
+                app:srcCompat="@drawable/ic_stop" />
+
+        </LinearLayout>
+
+
+        <!-- Information Panel Text Content -->
+        <LinearLayout
+            android:layout_gravity="center_horizontal"
+            android:id="@+id/infoPanel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#AAFFFFFF"
+            android:padding="8dp"
+            android:elevation="8dp">
+            <LinearLayout
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_gravity="center_horizontal"
+                        android:gravity="center_horizontal"
+
+                        android:id="@+id/tvDistance"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/black"
+                        android:textSize="24sp"
+                        android:text="0"
+                        android:textStyle="bold"
+                         />
+
+                    <TextView
+                        android:layout_gravity="center_horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Kilometer"
+                        android:textColor="@color/black"
+                        android:textSize="16sp"
+                        />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:text="0"
+                        android:layout_gravity="center_horizontal"
+                        android:id="@+id/tvCalories"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/black"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                         />
+
+                    <TextView
+                        android:layout_gravity="center_horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Calories"
+                        android:textColor="@color/black"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+                <LinearLayout
+
+                    android:layout_marginLeft="8dp"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+
+                    <TextView
+
+                        android:text="0"
+                        android:id="@+id/tvAcceleration"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+
+                        android:gravity="center"
+                        android:textColor="@color/black"
+                        android:textSize="24sp"
+                        android:textStyle="bold"
+                        />
+                    <TextView
+                        android:layout_gravity="center_horizontal"
+                        android:id="@+id/tvAverageSpeed"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Average Speed"
+                        android:textColor="@color/black"
+                        android:textSize="16sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+            <TextView
+                android:layout_marginTop="8dp"
+                android:layout_gravity="center"
+                android:id="@+id/tvTime"
+                android:text="00:00:00"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:gravity="center_vertical"
+                android:textColor="@color/black"
+                android:textSize="24sp"
+                />
+
+
+        </LinearLayout>
+        <!-- Bottom Function Area Buttons -->
+        <LinearLayout
+            android:id="@+id/camera_layout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center_horizontal"
+            android:orientation="horizontal">
+
+            <!-- Camera Button -->
+            <ImageButton
+                android:id="@+id/btnCamera"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/circular_button_background"
+
+                android:scaleType="centerInside"
+                app:srcCompat="@drawable/ic_menu_camera"
+                android:layout_marginEnd="16dp" />
+
+            <!-- Music Button -->
+            <ImageButton
+                android:id="@+id/btnMusic"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/circular_button_background"
+                android:layout_marginStart="32dp"
+                android:scaleType="centerInside"
+                android:layout_marginEnd="32dp"
+                app:srcCompat="@drawable/music" />
+            <ImageButton
+                android:id="@+id/btnPlayStop"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:background="@drawable/circular_button_background"
+                android:layout_marginStart="16dp"
+                android:scaleType="centerInside"
+                app:srcCompat="@drawable/ic_play"
+               />
+        </LinearLayout>
+    </LinearLayout>
+
+
+
+
+
+</RelativeLayout>

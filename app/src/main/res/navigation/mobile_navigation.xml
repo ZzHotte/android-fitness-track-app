@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.gmapdemo.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_maps" />
+
+    <fragment
+        android:id="@+id/nav_record"
+        android:name="com.example.gmapdemo.ui.record.RecordFragment"
+        android:label="@string/menu_record"
+        tools:layout="@layout/fragment_record" />
+
+
+    <fragment
+        android:id="@+id/nav_weather"
+        android:name="com.example.gmapdemo.ui.weather.WeatherFragment"
+        android:label="@string/menu_weather"
+        tools:layout="@layout/fragment_weather" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.gmapdemo.ui.profile.UserProfileFragment"
+        android:label="@string/menu_profile"
+        tools:layout="@layout/fragment_user_profile" />
+
+    <fragment
+        android:id="@+id/nav_member"
+        android:name="com.example.gmapdemo.ui.member.MembersManagementFragment"
+        android:label="Member" />
+
+
+    <fragment
+        android:id="@+id/UserProfileMoreFragment"
+        android:name="com.example.gmapdemo.ui.profile.UserProfileMoreFragment"
+        android:label="Target Fragment" />
+
+
+</navigation>

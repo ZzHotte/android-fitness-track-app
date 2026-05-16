@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="289dp"
+    android:height="404dp"
+    android:viewportWidth="289"
+    android:viewportHeight="404">
+
+  <!-- 背景 -->
+  <path
+      android:pathData="M15,0L274,0A15,15 0,0 1,289 15L289,389A15,15 0,0 1,274 404L15,404A15,15 0,0 1,0 389L0,15A15,15 0,0 1,15 0z"
+      android:fillColor="#BFC1CD"/>
+
+  <!-- 大云朵 -->
+  <path
+      android:pathData="M71,117a50.52,50 0,1 0,101.05 0a50.52,50 0,1 0,-101.05 0z"
+      android:fillColor="#818181"/>
+
+  <!-- 小云朵 -->
+  <path
+      android:pathData="M185.71,133.18m-33.82,0a33.82,33.82 0,1 1,67.65 0a33.82,33.82 0,1 1,-67.65 0"
+      android:fillColor="#818181"/>
+
+  <!-- 云朵的底部区域 -->
+  <path
+      android:pathData="M119.53,139.06h67.65v27.94h-67.65z"
+      android:fillColor="#818181"/>
+
+  <!-- 大云朵的外圈 -->
+  <path
+      android:pathData="M122.14,116.67m-43.79,0a43.79,43.79 0,1 1,87.58 0a43.79,43.79 0,1 1,-87.58 0"
+      android:fillColor="#6F6F6F"/>
+
+  <!-- 小云朵的外圈 -->
+  <path
+      android:pathData="M188.06,133.4m-27.06,0a27.06,27.06 0,1 1,54.12 0a27.06,27.06 0,1 1,-54.12 0"
+      android:fillColor="#6F6F6F"/>
+
+  <!-- 云朵底部的阴影 -->
+  <path
+      android:pathData="M125.57,135.86h62.98v24.6h-62.98z"
+      android:fillColor="#6F6F6F"/>
+
+  <!-- 雷电部分 -->
+  <path
+      android:pathData="M135,180L160,220L145,220L170,260L150,220L165,220L135,180z"
+      android:fillColor="#FFD700"/>
+
+</vector>

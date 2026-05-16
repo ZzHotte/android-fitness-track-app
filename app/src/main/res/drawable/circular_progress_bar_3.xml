@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+<!--    &lt;!&ndash; Background Circle (unfilled part) &ndash;&gt;
+    <item>
+        <shape android:shape="ring">
+            <solid
+                android:color="#000000"
+                android:width="8dp" /> &lt;!&ndash; Thickness of the ring &ndash;&gt;
+            <size
+                android:width="15dp"
+                android:height="15dp" /> &lt;!&ndash; Width and height of ring &ndash;&gt;
+        </shape>
+    </item>-->
+
+    <!-- Foreground Progress (filled part) -->
+    <item>
+        <rotate
+            android:fromDegrees="270"
+        android:pivotX="50%"
+        android:pivotY="50%">
+        <shape android:shape="ring">
+            <gradient
+                android:type="sweep"
+                android:useLevel="false"
+            android:startColor="#FF5722"
+            android:endColor="#FFC107" /> <!-- End color for gradient -->
+            <size
+                android:width="15dp"
+                android:height="15dp" /> <!-- Width and height of ring -->
+            <thickness android:thickness="8dp" /> <!-- Thickness of the progress bar -->
+        </shape>
+    </rotate>
+</item>
+    </layer-list>
